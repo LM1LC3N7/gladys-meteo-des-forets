@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-08
+
 ### Changed
 
 - Docs: trademark notice for Météo-France (no logo: its reproduction licence reserves the logo)
@@ -35,6 +37,7 @@ the notes of the version's GitHub Release.
 - Off season and before the file of the year exists: "no bulletin", not an
   error, nothing published as 0.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-meteo-des-forets/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-meteo-des-forets/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/LM1LC3N7/gladys-meteo-des-forets/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-meteo-des-forets/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-meteo-des-forets/releases/tag/v0.1.1

@@ -24,3 +24,5 @@ node scripts/mutants.mjs   # the mutants the tests must kill (slow)
 
 See [CLAUDE.md](CLAUDE.md) for the rules of the project. Licensed under the Apache License 2.0
 ([LICENSE](LICENSE), [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)).
+
+Météo-France and its logo are trademarks of Météo-France.

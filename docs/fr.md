@@ -89,3 +89,5 @@ sous **Licence Ouverte 2.0** (Etalab). Les niveaux sont repris tels que publiés
 L'intégration n'envoie rien d'autre qu'une requête GET au serveur de fichiers de Météo-France
 (`meteofrance.s3.sbg.io.cloud.ovh.net`), avec un User-Agent propre au module ; ni votre position ni
 vos départements ne sont envoyés (le fichier contient toute la France).
+
+Météo-France et son logo sont des marques de Météo-France.

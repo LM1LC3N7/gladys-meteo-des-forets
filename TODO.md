@@ -61,3 +61,4 @@
 
 - `countries: ["FR"]` when the store accepts it.
 - The department from the house position (outlines of data.gouv.fr), if asked.
+- 2026-12-08 — Logo: forbidden; https://meteofrance.com/droits-de-reproduction says the name and logo of Météo-France are protected as a trademark and the site licence covers private, personal or educational use only; holder read on https://meteofrance.com/mentions-legales: Météo-France (public administrative body). No logo, notice added.

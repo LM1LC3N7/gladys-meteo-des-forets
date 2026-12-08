@@ -29,3 +29,5 @@ external integrations (runtime dependency). Apache License 2.0.
 
 `test/kit/clock.mjs` is copied from `gladys-testkit` (same author, Apache
 License 2.0): the virtual and real clocks of the tests. Not in the image.
+
+Météo-France and its logo are trademarks of Météo-France. This integration is unofficial and is not affiliated with, endorsed or sponsored by Météo-France.

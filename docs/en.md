@@ -88,3 +88,5 @@ Météo des forêts, Météo-France, dataset "Archives de la Météo des forêts
 The integration sends nothing but a GET request to the file server of Météo-France
 (`meteofrance.s3.sbg.io.cloud.ovh.net`), with a User-Agent of its own; neither your position nor your
 departments are sent (the file holds the whole of France).
+
+Météo-France and its logo are trademarks of Météo-France.
